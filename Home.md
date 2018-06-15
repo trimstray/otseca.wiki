@@ -10,3 +10,4 @@ The basic goal is to get as much information about the scanned system as possibl
 
 After the scan finishes, a report is generated to examine specific nooks of the system.
 
+:bangbang: This documentation is incomplete and constantly developed.
